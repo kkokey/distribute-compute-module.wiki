@@ -6,4 +6,4 @@ We have a some plane.
 
 At first,
 1. Create module to running through daemon.
-2. That daemon will communicate each compute node.
+2. That daemon will communicating to each compute node.
